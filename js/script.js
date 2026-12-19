@@ -6,7 +6,7 @@
 // Formato: código país + área + número, SIN + ni espacios
 // Ejemplo Argentina: 5491123456789
 const CONFIG = {
-  whatsappNumber: "5491100000000",
+  whatsappNumber: "549381338-2231",
 };
 
 // =========================================================
